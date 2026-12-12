@@ -1,57 +1,61 @@
-# Hi, I'm Aisley Kirsikka.
+<p align="center"><img src="https://raw.githubusercontent.com/aisley22/aisley22/main/assets/header.svg" alt="Header" width="900"/></p>
 
-Computer Engineering student · Software development · Data analytics
+<p align="center"><a href="https://github.com/aisley22/aisley22/blob/main/README.md"><img alt="Home" src="https://img.shields.io/badge/Home-123C43?style=for-the-badge"/></a> &nbsp; · &nbsp; <a href="https://github.com/aisley22/aisley22/blob/main/pages/about.md"><img alt="About" src="https://img.shields.io/badge/About-503447?style=for-the-badge"/></a> &nbsp; · &nbsp; <a href="https://github.com/aisley22/aisley22/blob/main/pages/projects.md"><img alt="Projects" src="https://img.shields.io/badge/Projects-123C43?style=for-the-badge"/></a> &nbsp; · &nbsp; <a href="https://github.com/aisley22/aisley22/blob/main/pages/skills.md"><img alt="Toolkit" src="https://img.shields.io/badge/Toolkit-503447?style=for-the-badge"/></a> &nbsp; · &nbsp; <a href="https://github.com/aisley22/aisley22/blob/main/pages/journey.md"><img alt="Journey" src="https://img.shields.io/badge/Journey-123C43?style=for-the-badge"/></a></p>
 
-I'm a second-year Computer Engineering student at **Fr. C. Rodrigues Institute of Technology, Navi Mumbai**. I enjoy building practical applications, exploring data-driven solutions, and understanding how technology can solve real-world problems.
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;pause=1600&amp;color=E5A4BD&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Building+practical+software;Exploring+data-driven+solutions;Learning+through+hands-on+projects" alt="Building, exploring and learning"/></p>
 
-## About me
+## 01 / Behind the code
 
-- Exploring data analytics and full-stack development.
-- Interested in building functional, user-centric applications.
-- Assistant Technical Head at Agnel Cyber Club (ACC).
-- Second prize at the AIDL 18-hour Hackathon.
-- Learning through hands-on projects and collaboration.
+I'm a second-year Computer Engineering student at **Fr. C. Rodrigues Institute of Technology, Navi Mumbai**. I enjoy building practical applications, exploring data-driven solutions and creating functional user experiences.
 
-## Technical skills
+- Assistant Technical Head at **Agnel Cyber Club (ACC)**
+- Second prize at the **AIDL 18-hour Hackathon**
+- Exploring software development, data analytics and full-stack applications
 
-| Area | Technologies |
-| --- | --- |
-| Programming | Python, C, C++, Java, JavaScript |
-| Web development | HTML, CSS, React, Node.js, FastAPI |
-| Databases | SQL, MySQL, SQLite |
-| Data analytics | Pandas, NumPy, Matplotlib, Excel |
-| Developer tools | Git, GitHub, VS Code |
-| Design | Figma, UI/UX, Responsive Design |
+[Explore my journey](https://github.com/aisley22/aisley22/blob/main/pages/journey.md)
 
-## Selected projects
+## 02 / Selected work
 
-### [StockWise — Inventory Management & Stock Prediction](https://github.com/aisley22/Inventory-Management-and-Stock-Prediction)
-A desktop application combining inventory management, data analysis, and demand forecasting to support stock replenishment and inventory planning.
+| Project | Overview |
+| :--- | :--- |
+| **[StockWise](https://github.com/aisley22/Inventory-Management-and-Stock-Prediction)** | Inventory management and demand forecasting to support stock planning. <br> `Python` `MySQL` `Pandas` `Matplotlib` |
+| **CaseBridge** | Internal NGO operations dashboard for Sevavardhini, supporting projects, volunteers, tasks and attendance. <br> `React` `Vite` `Tailwind CSS` |
+| **[BIS Compliance Assistant](https://github.com/aisley22/bis-compliance-assistant)** | Bilingual assistant for accessing BIS certification information, including ISI and CRS requirements. |
+| **[InnovAltors](https://github.com/aisley22/InnovAltors)** | College event management platform with registrations, attendance and administrative reporting. <br> `React` `FastAPI` `MySQL` |
+| **[Silent Signals](https://github.com/aisley22/Silent-Signals)** | Environmental intelligence using weather and air-quality data to provide contextual recommendations. <br> `Python` `FastAPI` `Open-Meteo` · *In development* |
 
-`Python` · `MySQL` · `Pandas` · `Matplotlib` · `Machine Learning`
+[Explore project details](https://github.com/aisley22/aisley22/blob/main/pages/projects.md)
 
-### CaseBridge — Sevavardhini NGO Operations Dashboard
-An internal operations platform being developed for Sevavardhini NGO to streamline project management, volunteer coordination, task allocation, and attendance tracking.
+## 03 / Technical toolkit
 
-`React` · `Vite` · `Tailwind CSS`
+<div align="center">
 
-### [BIS Compliance Assistant](https://github.com/aisley22/bis-compliance-assistant)
-A bilingual compliance assistant designed to simplify access to BIS certification information, including ISI and CRS requirements.
+**Programming**
 
-### [InnovAltors — College Event Management](https://github.com/aisley22/InnovAltors)
-A role-based platform for managing college events, student registrations, attendance, administrative workflows, and reports.
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js&theme=dark" alt="Python, C, C++, Java, JavaScript" />
 
-`React` · `FastAPI` · `MySQL`
+**Development & databases**
 
-### [Silent Signals](https://github.com/aisley22/Silent-Signals) — *In development*
-An environmental intelligence platform that processes weather and air-quality data to generate contextual insights and recommendations.
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,fastapi,mysql,sqlite&theme=dark" alt="HTML, CSS, React, Node.js, FastAPI, MySQL, SQLite" />
 
-`Python` · `FastAPI` · `Open-Meteo`
+**Data, design & tools**
 
-## Beyond development
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Git, GitHub, VS Code, Figma" />
 
-I enjoy participating in hackathons, contributing to cybersecurity activities, designing interfaces, and exploring emerging technologies.
+![Pandas](https://img.shields.io/badge/Pandas-164E55?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-164E55?style=flat-square) ![Matplotlib](https://img.shields.io/badge/Matplotlib-164E55?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-164E55?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-164E55?style=flat-square)
 
-## Connect
+</div>
 
-[GitHub](https://github.com/aisley22) · [Portfolio repository](https://github.com/aisley22/Portfolio)
+## 04 / GitHub activity
+
+<div align="center">
+
+<img width="70%" src="https://streak-stats.demolab.com?user=aisley22&theme=dark&hide_border=true&background=101827&ring=E5A4BD&fire=E5A4BD&currStreakLabel=58B2A2" alt="GitHub contribution streak" />
+
+</div>
+
+## 05 / Connect
+[Portfolio repository](https://github.com/aisley22/Portfolio) · [GitHub](https://github.com/aisley22)
+
+---
+<p align="center"><img src="https://raw.githubusercontent.com/aisley22/aisley22/main/assets/footer.svg" alt="Stay curious. Keep building." width="900"/></p>
