@@ -14,14 +14,26 @@ Inventory management and demand forecasting to support stock planning.    `Pytho
 </details>
 
 <details>
-<summary><b>CaseBridge</b></summary>
+<summary><b>CaseBridge — AICTE Complaint Coordination</b></summary>
 
-Internal NGO operations dashboard for Sevavardhini, supporting projects, volunteers, tasks and attendance.    `React` `Vite` `Tailwind CSS`
+A complaint monitoring and coordination platform developed as a Smart India Hackathon prototype. It helps bureau officers identify related institutional complaints, coordinate document requests and reduce duplicated work.
 
-Repository link not provided.
+[View repository](https://github.com/AaronJJacob2007/CaseBridge)
+
+[View live demo](https://casebridge-rho.vercel.app/)
 
 </details>
 
+<details>
+<summary><b>Sevavardhini — NGO Operations Dashboard</b></summary>
+
+An internal operations platform being developed for Sevavardhini NGO to streamline project management, volunteer coordination, task allocation and attendance tracking.
+
+`React` `Vite` `Tailwind CSS`
+
+[View repository](https://github.com/architkokate/NGO-new)
+
+</details>
 <details>
 <summary><b>BIS Compliance Assistant</b></summary>
 
