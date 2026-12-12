@@ -19,7 +19,8 @@ I'm a second-year Computer Engineering student at **Fr. C. Rodrigues Institute o
 | Project | Overview |
 | :--- | :--- |
 | **[StockWise](https://github.com/aisley22/Inventory-Management-and-Stock-Prediction)** | Inventory management and demand forecasting to support stock planning. <br> `Python` `MySQL` `Pandas` `Matplotlib` |
-| **CaseBridge** | Internal NGO operations dashboard for Sevavardhini, supporting projects, volunteers, tasks and attendance. <br> `React` `Vite` `Tailwind CSS` |
+| **[CaseBridge](https://github.com/AaronJJacob2007/CaseBridge)** | AICTE complaint monitoring and inter-bureau coordination platform, developed as a Smart India Hackathon prototype. |
+| **[Sevavardhini — NGO Operations Dashboard](https://github.com/architkokate/NGO-new)** | Internal NGO operations platform supporting project management, volunteer coordination, task allocation and attendance tracking. <br> `React` `Vite` `Tailwind CSS` |
 | **[BIS Compliance Assistant](https://github.com/aisley22/bis-compliance-assistant)** | Bilingual assistant for accessing BIS certification information, including ISI and CRS requirements. |
 | **[InnovAltors](https://github.com/aisley22/InnovAltors)** | College event management platform with registrations, attendance and administrative reporting. <br> `React` `FastAPI` `MySQL` |
 | **[Silent Signals](https://github.com/aisley22/Silent-Signals)** | Environmental intelligence using weather and air-quality data to provide contextual recommendations. <br> `Python` `FastAPI` `Open-Meteo` · *In development* |
